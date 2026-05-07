@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Data Pendaftar</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+</head>
+
+<body onload="tampilData()">
+
+<div class="container">
+
+<h2>DATA PENDAFTAR</h2>
+
+<h3>Akun</h3>
+
+<input id="username_view" readonly>
+
+<h3>Data Siswa</h3>
+
+<input id="nama_lengkap">
+<input id="nama_panggilan">
+
+<select id="jenis_kelamin">
+  <option value="Laki-laki">Laki-laki</option>
+  <option value="Perempuan">Perempuan</option>
+</select>
+
+<input id="tempat_lahir">
+<input type="date" id="tanggal_lahir">
+
+<input id="anak_ke">
+<input id="jumlah_saudara">
+
+<h3>Data Orang Tua</h3>
+
+<input id="nama_ayah">
+<input id="nama_ibu">
+
+<h3>Alamat</h3>
+
+<input id="jalan">
+<input id="desa">
+<input id="kecamatan">
+<input id="kabupaten">
+<input id="no_telp">
+
+<h3>Data Sekolah</h3>
+
+<input id="nama_sekolah">
+<input id="kelas">
+<input id="alamat_sekolah">
+
+<h3>Biaya</h3>
+
+<input id="biaya_pendaftaran">
+<input id="infaq_bulanan">
+<input id="uang_makan">
+<input id="uang_jajan">
+
+<button class="btn" onclick="updateData()">
+  Update Data
+</button>
+
+<button class="btn-print" onclick="printData()">
+  Print
+</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
